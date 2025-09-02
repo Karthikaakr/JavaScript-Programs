@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome or Not</title>
+</head>
+<body>
+    <label>Enter a text </label>
+    <input type="text" id="text1" placeholder="Enter a text" /><br>
+    <button onclick="pallindrome()">Check</button>
+    <p id="result"></p>
+    
+</body>
+<script>
+     function pallindrome(){
+        var text = document.getElementById("text1").value;
+        var splittext = text.split("");
+        var reversetext = splittext.reverse();
+        var jointext = reversetext.join("");
+        if(text === jointext){
+            document.getElementById("result").innerHTML="That Text is Palindrome "
+        }
+        else{
+            document.getElementById("result").innerHTML="That text is Not a Palindrome"
+        }
+     }
+</script>
+</html>

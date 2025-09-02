@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfect Square Checker</title>
+</head>
+<body>
+  <h3>Perfect Square Checker</h3>
+
+  <input type="number" id="num" placeholder="Enter a number">
+  <button onclick="checkSquare()">Check</button>
+  <p id="demo"></p>
+  <p id="result"></p>
+  <script>
+    function checkSquare() {
+      let n = parseInt(document.getElementById("num").value);
+      let sqrt = Math.sqrt(n);
+      document.getElementById("demo").innerHTML=sqrt;
+      if (Number.isInteger(sqrt)) {
+        document.getElementById("result").innerText = n + " is a Perfect Square";
+      } else {
+        document.getElementById("result").innerText = n + " is NOT a Perfect Square";
+      }
+    }
+  </script>
+</body>
+</html>

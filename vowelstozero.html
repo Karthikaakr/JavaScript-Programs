@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vowels to Zero</title>
+</head>
+<body>
+    <label>Enter a text</label>
+    <input type="text" placeholder="Enter a Text " id="demo" />
+    <p id="result"></p>
+    <button onclick="convert()">Convert</button>
+    <script>
+        function convert(){
+            var text1 = document.getElementById("demo").value;
+            var converttext = text1.replace(/[aeiouAEIOU]/g,'0');
+            document.getElementById("result").innerHTML=converttext;
+        }
+    </script>
+</body>
+</html>

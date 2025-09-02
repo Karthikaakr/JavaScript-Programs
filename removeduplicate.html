@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Remove Duplicates (Simple Way)</h3>
+
+  <input type="text" id="text1" placeholder="Enter a string">
+  <button onclick="removeDuplicate()">Remove</button>
+  <p id="result"></p>
+
+  <script>
+    function removeDuplicate() {
+      let str = document.getElementById("text1").value;
+      let result = [...new Set(str)].join("");
+      document.getElementById("result").innerText = "Result: " + result;
+    }
+  </script>
+</body>
+</html>

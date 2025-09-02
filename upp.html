@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpperCase to LowerCase</title>
+</head>
+<body>
+    <label>Enter a Text here :</label>
+    <input type="text" id="num1" placeholder="Enter a Text" /><br>
+    <input type="text" id="num2" placeholder="Result" /><br>
+    <button onclick="upper()">Change UpperCase</button>
+    <button onclick="lower()">Change LowerCase</button>
+    <script>
+       
+        function lower(){
+           var text1 = document.getElementById("num1").value;
+           var text2 =text1.toLowerCase();
+           document.getElementById("num2").value=text2;
+        }
+        function upper(){
+            var text1 = document.getElementById("num1").value;
+            var text2 =text1.toUpperCase();
+            document.getElementById("num2").value=text2;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Anagram Checker</title>
+</head>
+<body>
+  <h3>Simple Anagram Checker</h3>
+  
+  <input type="text" id="word1" placeholder="First word">
+  <input type="text" id="word2" placeholder="Second word">
+  <button onclick="checkAnagram()">Check</button>
+  
+  <p id="result"></p>
+
+  <script>
+    function checkAnagram() {
+      let w1 = document.getElementById("word1").value.toLowerCase().replace(/\s/g,"");
+      let w2 = document.getElementById("word2").value.toLowerCase().replace(/\s/g,"");
+      if (w1.split("").sort().join("") === w2.split("").sort().join("")) {
+        document.getElementById("result").innerText = "They are Anagrams!";
+      } else {
+        document.getElementById("result").innerText = " Not Anagrams.";
+      }
+    }
+  </script>
+</body>
+</html>
